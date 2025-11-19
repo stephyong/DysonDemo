@@ -1,0 +1,15 @@
+# ROS 2 / colcon
+build/
+install/
+log/
+
+# Python venv
+.venv/
+venv/
+env/
+
+# Editor junk
+.vscode/
+.idea/
+*.swp
+*.swo

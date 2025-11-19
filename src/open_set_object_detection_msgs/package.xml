@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>open_set_object_detection_msgs</name>
+  <version>0.1.0</version>
+  <description>Custom messages/services for open-set object detection</description>
+
+  <maintainer email="barracuda@todo.todo">barracuda</maintainer>
+  <license>Apache-2.0</license>
+
+  <!-- Build system for interface packages -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- IDL generation (replaces message_generation/message_runtime) -->
+  <depend>rosidl_default_generators</depend>
+  <exec_depend>rosidl_default_runtime</exec_depend>
+  <exec_depend>ros2launch</exec_depend>
+
+  <!-- Message packages you reference inside your .msg/.srv -->
+  <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <!-- If you use std_msgs/Header etc., keep this too -->
+  <depend>std_msgs</depend>
+
+  <!-- Mark as an interface-only package -->
+  <member_of_group>rosidl_interface_packages</member_of_group>
+</package>
